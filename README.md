@@ -1,20 +1,75 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+<img width="1200" height="475" alt="EcoSmart Banner" src="/src/public/Screenshot 2026-03-25 at 10.28.12 AM.png" />
 </div>
 
-# Run and deploy your AI Studio app
+# 🌍 EcoSmart – Smart Waste Management System
 
-This contains everything you need to run your app locally.
+EcoSmart is an AI-powered web application designed to improve urban waste management through real-time reporting, intelligent analytics, and efficient task handling.
 
-View your app in AI Studio: https://ai.studio/apps/7da28d11-502b-433b-8512-439216fb267f
+The system connects **citizens, admins, and workers** to ensure transparency, faster response, and better city cleanliness.
 
-## Run Locally
+---
 
-**Prerequisites:**  Node.js
+## 🚀 Features
 
+### 👤 Citizen
+- Report waste with image & location  
+- Track complaint status (Pending → Assigned → Completed)  
+- View recycling centers  
+- Waste segregation guide  
+- Reward system & leaderboard  
+- AI chatbot assistant  
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+---
+
+### 🛠 Admin
+- View and manage all complaints  
+- Assign workers  
+- Monitor system via analytics dashboard  
+- Heatmap visualization of waste areas  
+- AI-based complaint insights  
+
+---
+
+### 🚛 Worker
+- View assigned tasks  
+- Navigate using route map  
+- Upload proof after cleaning (image)  
+- Update task status  
+
+---
+
+### 🤖 AI Features
+- Gemini-based chatbot assistant  
+- AI complaint summarizer  
+- Smart suggestions for users  
+
+---
+
+## 🏗 Tech Stack
+
+- **Frontend:** React.js, Tailwind CSS  
+- **Backend:** Node.js, Express.js  
+- **Database:** MongoDB  
+- **Authentication:** Firebase  
+- **Maps:** Leaflet / Google Maps  
+- **AI Integration:** Gemini API  
+
+---
+
+## ⚙️ Run Locally
+
+### 📌 Prerequisites
+- Node.js installed  
+- MongoDB (local or cloud)  
+- Firebase project setup  
+- Gemini API key  
+
+---
+
+### 🛠 Setup Steps
+
+1. Clone the repository  
+```bash
+git clone <your-repo-link>
+cd <project-folder>
